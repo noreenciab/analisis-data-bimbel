@@ -32,7 +32,8 @@ Filter **periode** dan **jenjang** di sidebar berlaku untuk tab Ringkasan, Pola 
 | File | Isi |
 |---|---|
 | `streamlit_app.py` | Seluruh aplikasi (satu file) |
-| `requirements.txt` | Dependensi ringan khusus dashboard: streamlit, pandas, numpy, altair |
+| `requirements.txt` | Dependensi ringan khusus dashboard: streamlit, pandas, numpy, altair. **Versi dikunci (`==`)** ke versi yang sudah diuji; naikkan versinya dengan sengaja, lalu uji lokal sebelum push |
+| `screenshots/` | Screenshot dashboard untuk README utama (diambil manual, perbarui jika tampilan berubah) |
 
 ## Memperbarui data
 Jalankan ulang `notebooks/03_model_churn.ipynb`. Notebook itu menulis ulang `model_metrik.csv`, `model_prediksi_uji.csv`, `model_odds_ratio.csv`, dan `risiko_churn_terbaru.csv`. Dashboard otomatis memakai versi terbaru setelah halaman di-refresh (data di-*cache*; klik **Rerun** atau mulai ulang Streamlit jika perlu).

@@ -6,6 +6,12 @@
 >
 > Tahap selesai: **cleaning → EDA → model churn → dashboard → hosting**.
 
+| Ringkasan: tren & proporsi murid | Risiko churn: hasil model & simulasi |
+|---|---|
+| ![Tab Ringkasan dashboard](app/screenshots/ringkasan.png) | ![Tab Risiko churn dashboard](app/screenshots/risiko_churn.png) |
+
+*Dashboard yang tidak dikunjungi beberapa hari akan "tidur"; klik tombol untuk menyalakannya (±30 detik).*
+
 ## Ringkasan
 Data laporan sesi dari sebuah bimbel privat home-visit di Sampit, Kalimantan Tengah. Datanya mencakup sekitar **5.300 sesi**, **122 murid**, dan **35 tutor** selama 18 bulan (Mei 2025 – Oktober 2026). Data aslinya diisi bebas oleh tutor lewat Google Form dan rekap spreadsheet tagihan, sehingga sangat tidak konsisten.
 
