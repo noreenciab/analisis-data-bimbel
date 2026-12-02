@@ -1,0 +1,123 @@
+murid_id,sesi_pertama,sesi_terakhir,n_sesi,n_bulan_aktif,n_tutor,rata_durasi_menit,mapel_utama_terbanyak,jenjang_awal,jenjang_terakhir,tingkat_terakhir,sekolah_id_terakhir,jenis_sekolah_terakhir,tanggal_daftar,sumber_info,sumber_info_detail
+S001,2025-04-15,2026-10-09,132,18,2,50.8,mengaji,SD,SD,4.0,SCH06,Swasta,,Tidak diketahui,
+S002,2025-04-17,2025-05-04,4,2,2,85.0,bahasa_inggris,SMP,SMP,9.0,SCH01,Swasta,,Tidak diketahui,
+S003,2025-04-26,2025-10-29,34,7,1,60.0,calistung,TK,TK,0.0,SCH02,Swasta,,Tidak diketahui,
+S004,2025-05-01,2026-05-21,130,12,1,65.5,matematika,SD,SD,6.0,SCH06,Swasta,,Tidak diketahui,
+S005,2025-05-01,2025-05-16,10,1,1,60.0,ipas,SD,SD,6.0,SCH05,Swasta,,Tidak diketahui,
+S006,2025-05-01,2026-10-02,292,18,4,69.5,murajaah,SD,SD,4.0,SCH06,Swasta,,Tidak diketahui,
+S007,2025-05-01,2026-10-12,199,18,1,68.9,matematika,SD,SD,6.0,SCH04,Swasta,,Tidak diketahui,
+S008,2025-05-01,2026-10-16,157,18,4,60.0,mengaji,TK,SD,2.0,SCH06,Swasta,,Tidak diketahui,
+S009,2025-05-01,2025-05-02,2,1,1,60.0,calistung,SD,SD,1.0,SCH08,Swasta,,Tidak diketahui,
+S010,2025-05-01,2026-10-16,232,17,4,60.0,mengaji,SD,SD,6.0,SCH07,Negeri,,Tidak diketahui,
+S011,2025-05-01,2025-05-21,21,1,3,87.4,matematika,SD,SD,6.0,SCH06,Swasta,,Tidak diketahui,
+S012,2025-05-02,2026-08-04,149,15,6,60.5,matematika,SD,SD,3.0,SCH07,Negeri,,Tidak diketahui,
+S013,2025-05-02,2026-09-30,153,15,5,60.0,mengaji,SD,SD,3.0,SCH04,Swasta,,Tidak diketahui,
+S014,2025-05-05,2026-09-28,64,17,3,60.1,bahasa_inggris,SD,SD,6.0,SCH05,Swasta,,Tidak diketahui,
+S015,2025-05-05,2025-09-29,17,5,2,60.0,bahasa_inggris,SD,SD,6.0,SCH10,Negeri,,Tidak diketahui,
+S016,2025-05-05,2026-09-30,65,16,3,60.9,matematika,SD,SMP,9.0,SCH09,Swasta,,Tidak diketahui,
+S017,2025-05-05,2026-06-07,130,14,3,63.5,semua_mapel,SD,SD,5.0,SCH06,Swasta,,Tidak diketahui,
+S018,2025-05-05,2026-09-29,119,17,4,60.0,calistung,Pra-sekolah,SD,1.0,SCH48,Negeri,,Tidak diketahui,
+S019,2025-05-05,2025-09-30,25,4,1,60.0,ipas,SD,SD,5.0,SCH06,Swasta,,Tidak diketahui,
+S020,2025-05-05,2026-06-08,166,14,2,59.9,calistung,SD,SD,2.0,SCH08,Swasta,,Tidak diketahui,
+S021,2025-05-06,2025-10-18,43,6,2,60.0,mengaji,SD,SD,3.0,SCH06,Swasta,,Tidak diketahui,
+S022,2025-05-06,2026-10-17,127,16,2,60.0,mengaji,SD,SD,6.0,SCH07,Negeri,,Tidak diketahui,
+S023,2025-05-06,2025-06-15,4,2,1,60.0,bahasa_inggris,SMP,SMP,9.0,SCH11,Swasta,,Tidak diketahui,
+S024,2025-05-06,2026-10-08,152,17,3,59.9,bahasa_inggris,TK,SD,2.0,SCH05,Swasta,,Tidak diketahui,
+S025,2025-05-06,2025-05-06,1,1,1,60.0,mengaji,TK,TK,0.0,SCH02,Swasta,,Tidak diketahui,
+S026,2025-05-06,2026-01-12,28,5,3,60.0,semua_mapel,SD,SD,6.0,SCH12,Negeri,,Tidak diketahui,
+S027,2025-05-06,2025-12-14,70,8,2,62.6,calistung,TK,TK,0.0,SCH13,Swasta,,Tidak diketahui,
+S028,2025-05-07,2026-09-30,48,5,2,60.0,matematika,TK,SD,2.0,SCH43,Swasta,2026-07-13,Teman,Teman
+S029,2025-05-11,2025-05-18,2,1,1,60.0,calistung,TK,TK,0.0,SCH14,Swasta,,Tidak diketahui,
+S030,2025-05-13,2026-10-03,92,18,3,76.5,matematika,SD,SD,5.0,SCH06,Swasta,,Tidak diketahui,
+S031,2025-05-13,2026-09-30,108,14,4,60.3,matematika,SD,SD,4.0,SCH12,Negeri,,Tidak diketahui,
+S032,2025-05-14,2025-12-04,52,8,1,60.0,calistung,SD,SD,4.0,SCH15,Negeri,,Tidak diketahui,
+S033,2025-05-21,2026-05-07,79,12,3,57.8,bahasa_indonesia,SD,SD,6.0,SCH07,Negeri,,Tidak diketahui,
+S034,2025-05-23,2026-06-07,41,13,1,60.0,matematika,SD,SD,5.0,SCH06,Swasta,,Tidak diketahui,
+S035,2025-05-30,2025-10-19,34,6,4,65.3,mengaji,SD,SD,5.0,SCH06,Swasta,,Tidak diketahui,
+S036,2025-06-03,2025-11-15,10,5,1,54.5,bahasa_inggris,SMP,SMP,7.0,SCH01,Swasta,,Tidak diketahui,
+S037,2025-06-14,2025-06-21,3,1,1,60.0,calistung,Pra-sekolah,Pra-sekolah,-2.0,,,2025-06-03,Teman,Teman
+S038,2025-06-16,2025-06-26,7,1,1,60.0,calistung,TK,TK,0.0,SCH16,Swasta,2025-06-13,Instagram,Instagram
+S039,2025-06-18,2026-06-08,106,12,2,60.0,mengaji,SD,SD,1.0,SCH06,Swasta,2025-06-15,Instagram,Instagram
+S040,2025-06-21,2026-09-23,51,13,2,71.9,calistung,SD,SD,2.0,SCH04,Swasta,2025-06-17,Teman,Teman
+S041,2025-06-27,2026-06-01,61,12,2,60.0,mengaji,SD,SD,1.0,SCH06,Swasta,2025-06-24,Instagram,Instagram
+S042,2025-07-05,2026-01-03,35,7,2,60.0,calistung,TK,TK,-1.0,SCH03,Swasta,2025-06-21,Teman,Teman
+S043,2025-07-08,2025-07-31,10,1,1,60.0,calistung,TK,TK,0.0,SCH17,Swasta,2025-07-04,Instagram,Instagram
+S044,2025-07-12,2026-01-17,27,7,1,73.3,mengaji,SD,SD,3.0,SCH05,Swasta,2025-07-04,Instagram,Instagram
+S045,2025-07-19,2025-12-05,7,5,2,60.0,matematika,SMP,SMP,9.0,SCH18,Negeri,2025-07-10,Instagram,Instagram
+S046,2025-07-22,2025-11-28,31,5,2,61.9,calistung,SD,SD,1.0,SCH19,Negeri,2025-07-18,Keluarga,Saudara
+S047,2025-07-22,2025-12-02,40,6,1,60.0,matematika,SD,SD,2.0,SCH07,Negeri,2025-07-17,Teman,Teman
+S048,2025-07-24,2025-08-15,5,2,1,60.0,calistung,TK,TK,0.0,SCH20,Swasta,2025-07-19,Instagram,Instagram
+S049,2025-07-25,2025-11-27,26,5,2,59.0,calistung,TK,TK,0.0,SCH22,Swasta,2025-07-24,Instagram,Instagram
+S050,2025-07-25,2025-07-25,1,1,1,60.0,calistung,SD,SD,1.0,SCH23,Swasta,,Tidak diketahui,
+S051,2025-07-25,2026-10-06,101,16,2,62.5,matematika,SD,SD,4.0,SCH21,Negeri,2025-07-12,Instagram,Instagram
+S052,2025-08-04,2026-10-03,56,12,3,60.2,calistung,TK,SD,1.0,SCH43,Swasta,2025-07-30,Instagram,Instagram
+S053,2025-08-04,2025-09-05,9,2,1,58.9,calistung,SD,SD,1.0,SCH25,Negeri,2025-07-31,Teman,Teman
+S054,2025-08-04,2026-09-29,49,12,4,67.9,matematika,SMP,SMP,8.0,SCH11,Swasta,2025-07-16,Teman,Teman
+S055,2025-08-04,2026-02-15,36,7,2,66.4,mengaji,SD,SD,1.0,SCH06,Swasta,2025-07-22,Teman,Teman
+S056,2025-08-10,2026-04-18,31,8,3,61.4,matematika,SD,SD,6.0,SCH27,Swasta,2025-07-23,Grup WhatsApp,Grup WhatsApp
+S057,2025-08-15,2026-04-23,46,7,4,64.7,calistung,SD,SD,1.0,SCH23,Swasta,2025-08-13,Teman,Teman
+S058,2025-08-15,2025-08-25,8,1,1,40.0,mengaji,TK,TK,-1.0,,,,Tidak diketahui,
+S059,2025-08-16,2025-08-16,1,1,1,60.0,calistung,SD,SD,2.0,SCH29,Swasta,2025-07-20,Instagram,Instagram
+S060,2025-08-16,2025-09-26,5,2,1,60.0,matematika,SD,SD,5.0,SCH12,Negeri,2025-08-03,Instagram,Instagram
+S062,2025-08-20,2025-08-21,2,1,1,60.0,calistung,TK,TK,0.0,SCH30,Swasta,2025-08-06,Instagram,Instagram
+S063,2025-11-05,2026-06-08,82,8,2,60.7,calistung,Pra-sekolah,Pra-sekolah,-2.0,,,2025-11-01,Teman,Teman
+S064,2025-08-27,2025-10-01,7,3,2,60.0,calistung,TK,TK,-1.0,SCH13,Swasta,2025-08-20,Instagram,Instagram
+S065,2025-09-03,2026-05-20,46,9,4,60.0,matematika,SD,SD,6.0,SCH15,Negeri,2025-08-27,Teman,Teman
+S066,2025-09-03,2025-11-27,33,3,1,60.0,ipa,Umum,SMA,10.0,SCH31,Negeri,,Tidak diketahui,
+S067,2025-09-08,2026-09-30,133,12,1,60.1,mengaji,SD,SD,2.0,SCH06,Swasta,2025-09-01,Teman,Teman
+S068,2025-09-24,2026-03-09,36,6,3,67.2,matematika,SD,SD,4.0,SCH32,Negeri,2025-09-23,Instagram,Instagram
+S069,2025-10-03,2025-12-12,8,3,2,63.8,matematika,SMA,SMA,10.0,SCH33,Negeri,,Tidak diketahui,
+S070,2025-10-11,2026-09-14,15,5,2,60.0,calistung,Pra-sekolah,Pra-sekolah,-2.0,SCH48,Negeri,2025-06-03,Instagram,Instagram
+S071,2025-10-13,2026-10-08,86,12,2,62.0,calistung,TK,SD,1.0,SCH21,Negeri,2025-10-10,Instagram,Instagram
+S072,2025-10-15,2026-09-29,91,11,3,60.0,ipas,SD,SD,6.0,SCH15,Negeri,2025-10-13,Teman,Teman
+S073,2025-10-15,2026-09-30,73,12,7,60.7,calistung,TK,SD,1.0,SCH07,Negeri,2025-10-13,Teman,Teman
+S074,2025-10-21,2026-10-09,28,10,3,58.9,bahasa_arab,SD,SD,2.0,SCH06,Swasta,2025-10-05,Instagram,Instagram
+S075,2025-10-22,2025-11-25,6,2,1,55.0,ipa,SMP,SMP,7.0,SCH36,Swasta,2025-10-11,Instagram,Instagram
+S076,2025-11-11,2025-12-09,12,2,1,60.0,matematika,SD,SD,5.0,SCH37,Negeri,2025-11-10,Keluarga,Saudara
+S077,2025-11-12,2026-01-28,13,3,1,60.0,matematika,SD,SD,2.0,SCH38,Negeri,2025-10-31,Instagram,Instagram
+S078,2025-11-15,2026-04-18,15,6,1,80.0,matematika,SMP,SMP,9.0,SCH18,Negeri,2025-11-08,Teman,Teman
+S079,2025-11-30,2025-12-04,5,2,1,60.0,pr_ujian,SD,SD,2.0,SCH05,Swasta,2025-11-26,Teman,Teman
+S080,2026-01-05,2026-10-20,68,10,1,60.0,calistung,Pra-sekolah,TK,-1.0,SCH14,Swasta,2025-12-13,Instagram,Instagram
+S081,2026-01-05,2026-05-09,8,3,1,60.0,mengaji,TK,TK,0.0,SCH39,Swasta,2026-01-02,Instagram,Instagram
+S082,2026-01-06,2026-07-09,27,7,2,60.0,bahasa_inggris,SD,SD,5.0,SCH06,Swasta,2025-12-05,Teman,Teman
+S083,2026-01-06,2026-09-30,57,9,2,60.0,matematika,SMP,SMP,8.0,SCH40,Negeri,2025-12-10,Instagram,Instagram
+S084,2026-01-08,2026-09-29,53,9,2,62.5,bahasa_inggris,SMP,SMA,10.0,SCH31,Negeri,2026-01-05,Teman,Teman
+S085,2026-01-12,2026-06-07,54,6,2,60.4,semua_mapel,SD,SD,1.0,SCH06,Swasta,,Tidak diketahui,
+S086,2026-01-15,2026-01-29,4,1,1,60.0,bahasa_inggris,SMP,SMP,7.0,SCH01,Swasta,2026-01-05,Instagram,Instagram
+S087,2026-01-19,2026-01-29,6,1,1,61.7,bahasa_inggris,SD,SD,1.0,SCH06,Swasta,2026-01-15,Instagram,Instagram
+S088,2026-01-29,2026-01-29,1,1,1,60.0,bahasa_arab,SD,SD,1.0,SCH06,Swasta,2025-10-03,Instagram,Instagram
+S089,2026-02-05,2026-03-12,7,2,1,60.0,mengaji,TK,TK,0.0,,,2026-01-30,Instagram,Instagram
+S090,2026-02-09,2026-07-30,52,6,3,60.3,calistung,TK,SD,1.0,SCH04,Swasta,2026-02-05,Instagram,Instagram
+S091,2026-02-09,2026-07-01,31,6,1,63.9,calistung,TK,TK,0.0,SCH41,Swasta,2026-02-08,Instagram,Instagram
+S092,2026-03-10,2026-03-28,9,1,1,33.3,mengaji,TK,TK,-1.0,,,,Tidak diketahui,
+S093,2026-03-31,2026-05-29,17,3,2,60.0,calistung,TK,TK,0.0,SCH42,Swasta,2026-03-16,Instagram,Instagram
+S094,2026-04-01,2026-05-21,26,2,1,60.0,fikih,SD,SD,1.0,SCH19,Negeri,2026-03-09,Instagram,Instagram
+S095,2026-04-04,2026-07-22,29,4,2,60.9,matematika,SD,SD,2.0,SCH06,Swasta,2026-04-04,Instagram,Instagram
+S096,2026-04-15,2026-06-10,11,3,1,58.9,calistung,TK,Pra-sekolah,-2.0,SCH03,Swasta,2026-04-07,Instagram,Instagram
+S097,2026-04-20,2026-10-19,31,7,3,64.5,matematika,SD,SD,2.0,SCH43,Swasta,2026-04-12,Teman,Teman
+S098,2026-04-24,2026-10-20,49,7,3,60.1,bahasa_arab,SD,SD,3.0,SCH23,Swasta,2026-04-13,Instagram,Instagram
+S099,2026-04-25,2026-06-13,17,3,2,84.1,murajaah,TK,TK,0.0,SCH44,Swasta,2026-04-24,Instagram,Instagram
+S100,2026-06-02,2026-06-20,4,1,1,60.0,bahasa_indonesia,SD,SD,3.0,SCH46,Swasta,2026-05-07,Instagram,Instagram
+S101,2026-06-03,2026-07-20,7,2,1,60.0,calistung,TK,TK,0.0,SCH47,Swasta,2026-06-23,Instagram,Instagram
+S102,2026-07-07,2026-07-22,7,1,1,60.0,matematika,SMP,SMP,8.0,SCH01,Swasta,2026-06-26,Instagram,Instagram
+S103,2026-07-15,2026-09-24,17,3,1,60.0,calistung,SD,SD,1.0,SCH48,Negeri,2026-07-12,Teman,Teman
+S104,2026-07-20,2026-07-29,4,1,1,60.0,bahasa_indonesia,SD,SD,3.0,SCH04,Swasta,2026-07-13,Keluarga,Adik
+S106,2026-07-21,2026-09-17,26,3,3,61.2,ipas,SD,SD,3.0,SCH25,Negeri,2026-07-04,Instagram,Instagram
+S107,2026-07-22,2026-09-23,11,3,2,60.0,bahasa_inggris,TK,TK,0.0,SCH14,Swasta,2026-07-15,Instagram,Instagram
+S108,2026-08-01,2026-09-30,13,2,1,60.0,matematika,SMP,SMP,7.0,SCH49,Negeri,2026-07-29,Teman,Teman
+S109,2026-08-01,2026-09-30,14,2,1,60.0,matematika,SD,SD,3.0,SCH50,Negeri,2026-07-29,Teman,Teman
+S110,2026-08-02,2026-08-10,4,1,1,60.0,mengaji,TK,TK,-1.0,SCH03,Swasta,2026-07-13,Teman,Teman
+S111,2026-08-03,2026-10-21,29,3,1,60.0,mengaji,TK,TK,0.0,,,2026-07-30,Instagram,Instagram
+S112,2026-08-04,2026-10-09,31,3,1,58.6,calistung,SD,SD,1.0,SCH51,Negeri,2026-07-10,Instagram,Instagram
+S113,2026-08-04,2026-10-09,31,3,1,59.0,bahasa_dayak,SD,SD,3.0,SCH52,Negeri,2026-07-10,Instagram,Instagram
+S114,2026-08-04,2026-09-15,16,2,1,60.0,bahasa_inggris,SMP,SMP,7.0,SCH53,Negeri,2026-07-10,Instagram,Instagram
+S115,2026-08-04,2026-09-29,18,2,1,61.7,matematika,SD,SD,6.0,SCH07,Negeri,2026-07-20,Teman,Teman
+S116,2026-08-04,2026-09-29,15,2,1,60.0,calistung,TK,TK,0.0,SCH34,Swasta,2026-07-31,Instagram,Instagram
+S117,2026-08-07,2026-08-21,4,1,2,60.0,calistung,TK,TK,0.0,SCH54,Swasta,2026-07-31,Instagram,Instagram
+S118,2026-08-31,2026-09-28,4,2,1,61.0,bahasa_inggris,SD,SD,1.0,SCH06,Swasta,2026-08-29,Teman,Teman
+S119,2026-09-02,2026-09-30,16,1,1,60.0,matematika,SD,SD,5.0,SCH06,Swasta,2026-08-17,Teman,Teman
+S120,2026-09-02,2026-09-30,16,1,1,60.0,matematika,SMP,SMP,7.0,SCH01,Swasta,2026-08-12,Teman,Teman
+S121,2026-09-14,2026-10-14,10,2,1,60.0,mengaji,Pra-sekolah,Pra-sekolah,-2.0,SCH55,Swasta,2026-08-03,Teman,Teman
+S122,2026-09-24,2026-10-05,4,2,1,55.8,calistung,TK,TK,0.0,SCH39,Swasta,2026-07-31,Instagram,Instagram
+S123,2026-09-24,2026-10-05,4,2,1,56.5,calistung,TK,TK,0.0,SCH39,Swasta,2026-07-31,Instagram,Instagram
+S124,2026-09-02,2026-09-18,8,1,1,61.0,bahasa_inggris,SD,SD,2.0,SCH56,Negeri,2026-08-09,Instagram,Instagram

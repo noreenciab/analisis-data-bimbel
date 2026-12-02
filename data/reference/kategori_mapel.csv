@@ -1,0 +1,27 @@
+kode,nama_mapel,kelompok,jenis,kata_kunci_regex,catatan
+akidah_akhlak,Akidah Akhlak,Pendidikan Agama Islam,mapel,aqidah|akidah|aqidah akhlak|akhlak,
+quran_hadis,Al-Qur'an Hadis,Pendidikan Agama Islam,mapel,qur.?\s?an[ -]?hadi|qurdis|\bhadis|\bhadits,
+bahasa_arab,Bahasa Arab,Bahasa,mapel,bahasa arab|\bb\.?\s?arab\b|\bbarab\b|mufradat|kosa ?kata arab,
+bahasa_dayak,Bahasa Dayak,Bahasa,mapel,dayak|bahasa daerah|\bb\.?\s?daerah|mulok|muatan lokal,mulok/bahasa daerah di Kalteng = Bahasa Dayak
+bahasa_indonesia,Bahasa Indonesia,Bahasa,mapel,indonesia|\bb\.?\s?indo|bindo|pantun|kalimat(?! ?t[h]?ayyibah| ?syahadat)|ide pokok|puisi|literasi|teka.?teki|(?<!soal )\bcerita\b|\bny\b|\bng\b,
+bahasa_inggris,Bahasa Inggris,Bahasa,mapel,inggris|english|speaking|vocab|tense|conversation|grammar|\bb\.?\s?ing|part of|clothes|on and in|in and on|how old|asking|ingg?ris|chapter|\bmy (school|house|family)|\bi (dont |don't )?like|on dan in,
+bahasa_mandarin,Bahasa Mandarin,Bahasa,mapel,mandarin|chinese|hanzi|pinyin,
+calistung,"Calistung (membaca, menulis, dan berhitung)",Pra-sekolah & Calistung,mapel,calistung|kalistung|calistuny|membaca|menulis(?! arab)|baca tulis(?! qur| al)|berhitung|suku kata|huruf(?! hijaiyah| arab)|abjad|abzad|alfabet|\beja\b|mengeja,
+fikih,Fikih,Pendidikan Agama Islam,mapel,fiqih|fiqh|fikih|sholat|shalat|wudhu|thaharah|bersuci|puasa|zakat,
+ipa,IPA (Ilmu Pengetahuan Alam),Sains & Sosial,mapel,\bipa\b|sains|science|fisika|biologi|kimia,
+ipas,IPAS (Ilmu Pengetahuan Alam dan Sosial),Sains & Sosial,mapel,\bipas\b|\bipa[dk]\b,
+ips,IPS (Ilmu Pengetahuan Sosial),Sains & Sosial,mapel,\bips\b|sejarah(?! kebudayaan)|geografi|ekonomi|sosiologi,
+matematika,Matematika,Matematika,mapel,"mat[a-z]{0,2}matika|mtk|math|(?<!ber)hitung|perkalian|pembagian|penjumlahan|pengurangan|pecahan|bangun|geometri|aljabar|\bkpk\b|\bfpb\b|numerasi|bilangan|matika|\bmtm\b|barisan|deret|matenatika|bentuk ruang|mengenal waktu|jam\b",
+mengaji,Mengaji,Al-Qur'an,mapel,ngaji|mengaji|mengaju|menagaji|memgaji|iqro|iqra|tajwid|\bbtq\b|tahsin|hijaiyah|makhraj|tilawah|menulis arab|huruf arab|al-?qur.?an(?! ?hadi)|\bqur.?an\b(?! ?hadi),
+mewarnai,Mewarnai,Pra-sekolah & Calistung,mapel,mewarnai|warnai|mengenal warna,
+motorik_sensorik,Motorik dan Sensorik,Pra-sekolah & Calistung,mapel,motorik|sensorik|sencort|menggunting|menempel|meronce|kolase|plastisin|playdough,
+murajaah,Muraja'ah,Al-Qur'an,mapel,muroja|muraja|murojaah|hafal|hapal|tahfi[zd]|juz|surah|surat|al ?mulk|mursalat|al ?balad|an ?naba|\b(al|an|at|asy|ad|az)[ -]?(jin|fajr|ghasiyah|ghosyiyah|buruj|insyiqaq|insiqaq|muzzamm?il|muluk|a'?la|kafirun|ikhlas|falaq|nas|lahab|kautsar|kautsar|ma'?un|quraisy|fil|humazah|asr|takatsur|qari'?ah|adiyat|zalzalah|bayyinah|qadr|alaq|tin|insyirah|dhuha|lail|syams|thariq|tariq|muthaffifin|muttaffifin|infithar|takwir|abasa|nazi'?at|naba|mursalat|insan|qiyamah|muddatsir|mudatsir|jinn|nuh|ma'?arij|haqqah|qalam|mulk|baqarah|fatihah|kahfi|yasin)\b|atta ria,termasuk hafalan surah/juz
+pai,PAI (Pendidikan Agama Islam),Pendidikan Agama Islam,mapel,\bpai\b|pendidikan agama|\bagama\b|\bdoa\b|dzikir|zikir,
+pjok,"PJOK (Pendidikan Jasmani, Olahraga, dan Kesehatan)","Seni, Olahraga & TIK",mapel,pjok|penjas|olahraga|senam,
+ppkn,PPKn (Pendidikan Pancasila dan Kewarganegaraan),Sains & Sosial,mapel,ppkn|\bpkn\b|pancasila|kewarganegaraan,
+seni_budaya,Seni Budaya,"Seni, Olahraga & TIK",mapel,seni budaya|sbdp|seni musik|menyanyi|\blagu\b|\btari\b|seni(?! rupa)|semi budaya|\bsbk\b|kerajinan|prakarya,
+seni_rupa,Seni Rupa,"Seni, Olahraga & TIK",mapel,seni rupa|menggambar|gambar bebas|melukis|kolase gambar,
+ski,SKI (Sejarah Kebudayaan Islam),Pendidikan Agama Islam,mapel,\bski\b|sejarah kebudayaan islam|kisah nabi|sirah,
+tik,TIK (Teknologi Informasi dan Komunikasi),"Seni, Olahraga & TIK",mapel,\btik\b|tikom|informatika|komputer|laptop|paint|photoshop|animasi,
+pr_ujian,PR & persiapan ujian,Aktivitas,aktivitas,\bpr\b|tugas|ulangan|ujian|\buts\b|\buas\b|\bpts\b|\bpas\b|\bsts\b|\bsas\b|\btka\b|olimpiade|latihan soal|persiapan|asesmen|try ?out|kisi|\bsoal,bukan mapel; bisa muncul bersama mapel apa pun
+semua_mapel,Semua mata pelajaran,Aktivitas,aktivitas,semua mapel|semua mata pelajaran|semua pelajaran|all subject,pendampingan semua mapel sekolah
