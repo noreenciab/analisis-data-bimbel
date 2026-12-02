@@ -2,6 +2,8 @@
 
 Dashboard interaktif untuk menjelajahi hasil analisis dan model churn.
 
+**Versi online:** https://dashboard-data-bimbel.streamlit.app/
+
 ```bash
 # dari folder utama proyek
 pip install -r app/requirements.txt
@@ -39,3 +41,6 @@ Jalankan ulang `notebooks/03_model_churn.ipynb`. Notebook itu menulis ulang `mod
 1. Push repo ke GitHub (pastikan `data/raw/` dan `data/private/` tidak ikut, sudah diatur di `.gitignore`).
 2. Di [share.streamlit.io](https://share.streamlit.io), pilih repo, lalu isi **Main file path**: `app/streamlit_app.py`.
 3. Streamlit Cloud otomatis memakai `app/requirements.txt` (dicari di folder file utama terlebih dulu).
+4. Di **Advanced settings**, pilih Python 3.13.
+
+Setiap push ke branch `main` otomatis memperbarui dashboard online.

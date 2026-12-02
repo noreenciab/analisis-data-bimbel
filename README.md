@@ -1,6 +1,10 @@
 # Analisis Sesi Les Bimbel Privat Home-Visit (2025–2026)
 
-> Tahap selesai: **cleaning → EDA → model churn → dashboard**. Tahap berikutnya: hosting dashboard.
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-data-bimbel.streamlit.app/)
+
+> **Dashboard interaktif: [dashboard-data-bimbel.streamlit.app](https://dashboard-data-bimbel.streamlit.app/)**
+>
+> Tahap selesai: **cleaning → EDA → model churn → dashboard → hosting**.
 
 ## Ringkasan
 Data laporan sesi dari sebuah bimbel privat home-visit di Sampit, Kalimantan Tengah. Datanya mencakup sekitar **5.300 sesi**, **122 murid**, dan **35 tutor** selama 18 bulan (Mei 2025 – Oktober 2026). Data aslinya diisi bebas oleh tutor lewat Google Form dan rekap spreadsheet tagihan, sehingga sangat tidak konsisten.
@@ -92,4 +96,4 @@ jupyter notebook notebooks/03_model_churn.ipynb
 - [x] 02 Exploratory data analysis
 - [x] 03 Model: prediksi churn murid
 - [x] 04 Dashboard interaktif (Streamlit)
-- [ ] 05 Hosting (Streamlit Community Cloud)
+- [x] 05 Hosting ([Streamlit Community Cloud](https://dashboard-data-bimbel.streamlit.app/))
