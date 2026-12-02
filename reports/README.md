@@ -1,5 +1,7 @@
 # reports/
 
+[`laporan_temuan_eda.md`](laporan_temuan_eda.md) adalah **laporan temuan EDA untuk pemilik bimbel**: bahasa sehari-hari, 13 grafik, dan tabel rekomendasi. Teksnya ditulis manual (tidak dibuat ulang oleh notebook), jadi perbarui jika angka di notebook 02 berubah.
+
 `figures/` berisi semua grafik dari notebook 02 dan 03. Grafik dibuat ulang setiap kali notebook dijalankan, jadi **jangan diedit manual**. Semua grafik hanya memakai data anonim.
 
 ## Indeks grafik

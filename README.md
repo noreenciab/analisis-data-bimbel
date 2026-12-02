@@ -13,6 +13,7 @@ Data laporan sesi dari sebuah bimbel privat home-visit di Sampit, Kalimantan Ten
 - **Tren & musim:** volume tumbuh dari sekitar 200–270 menjadi 360–430 sesi/bulan. Penurunan musiman mengikuti **kalender sekolah**: saat libur Lebaran 2026, sesi turun 90%, sedangkan saat puasa dengan sekolah tetap masuk hanya turun 21%.
 - **Retensi:** masa paling rawan adalah 1–3 bulan pertama. Murid paling banyak berhenti di akhir semester.
 - **Tutor & sekolah:** 5 tutor memegang 37% sesi, dan hanya 14 dari 35 tutor yang masih aktif, sehingga beban per tutor naik ke ±31 sesi/bulan di akhir data. Satu SD swasta menyumbang ±30% sesi.
+- **Laporan untuk pemilik bimbel:** [ringkasan temuan & rekomendasi](reports/laporan_temuan_eda.md) dalam bahasa sehari-hari.
 - **Model churn:** regresi logistik (PR-AUC 0,61) **setara dengan aturan sederhana** "urutkan murid menurut hari tanpa sesi" (0,59). Model yang lebih kompleks justru *overfit*. Peringatan muncul sekitar 30 hari sebelum churn terkonfirmasi.
 
 ## Struktur
@@ -38,7 +39,9 @@ Data laporan sesi dari sebuah bimbel privat home-visit di Sampit, Kalimantan Ten
 │   ├── streamlit_app.py      # dashboard interaktif
 │   └── requirements.txt      # dependensi ringan khusus dashboard
 ├── models/churn_model.joblib # model churn (regresi logistik)
-├── reports/figures/          # grafik dari notebook 02 & 03
+├── reports/
+│   ├── laporan_temuan_eda.md # laporan temuan untuk pemilik bimbel
+│   └── figures/              # grafik dari notebook 02 & 03
 └── requirements.txt
 ```
 
@@ -50,7 +53,7 @@ Setiap folder punya README sendiri:
 | [`notebooks/`](notebooks/README.md) | Urutan notebook, cara menjalankan, **keputusan & temuan EDA** (definisi churn, sensitivitas, studi kasus Ramadan) |
 | [`app/`](app/README.md) | Isi dashboard, cara menjalankan, langkah hosting |
 | [`models/`](models/README.md) | Isi file model, contoh kode, **desain & hasil model churn** |
-| [`reports/`](reports/README.md) | Indeks semua grafik beserta bagian notebook asalnya |
+| [`reports/`](reports/README.md) | [Laporan temuan untuk pemilik bimbel](reports/laporan_temuan_eda.md), indeks semua grafik beserta bagian notebook asalnya |
 
 ### Model data (star schema)
 ```
